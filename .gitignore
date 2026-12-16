@@ -1,0 +1,82 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Medical imaging data
+/dataset/
+/nnUNet_raw/
+/nnUNet_preprocessed/
+/nnUNet_results/
+*.nrrd
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.mhd
+
+# Preprocessed data
+*.b2nd
+*.npy
+*.npz
+*.pkl
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Experiment outputs
+/reports/
+/experiments/results/
+/backups/
+*.log
+
+# Historical evidence - local only
+/evidence/migration/original_reports/
+/evidence/migration/original_scripts/
+
+# Frozen environment - review before publishing
+/reference/EXP00/environment/
+/environment/EX01/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating systems and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Migration evidence and frozen references
+/evidence/
+/reference/
+
+# Experiment configuration - review before publishing
+/experiments/EX01/

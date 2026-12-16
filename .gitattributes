@@ -1,0 +1,5 @@
+# EX01 shell scripts use Linux line endings
+*.sh text eol=lf
+
+# Preserve exact bytes of frozen nnU-Net source
+/nnUNet/** -text -filter -ident -working-tree-encoding
